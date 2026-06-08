@@ -1,0 +1,15 @@
+# Secrets — NEVER commit these
+API_KEY.txt
+db_config.php
+
+# Diagnostic / debug-only scripts (not part of production)
+_diag.php
+
+# Server-synced junk
+*.log
+error_log
+*.bak
+
+# OS junk
+.DS_Store
+Thumbs.db
