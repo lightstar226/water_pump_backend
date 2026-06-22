@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aquatopos — ¿Qué es y cómo funciona?</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+            max-width: 720px;
+            margin: 2em auto;
+            padding: 0 1em;
+            line-height: 1.6;
+            color: #222;
+        }
+        h1 { font-size: 1.6em; margin-bottom: 0.4em; }
+        h2 { font-size: 1.2em; margin-top: 1.6em; }
+        ul { padding-left: 1.4em; }
+        .lead { color: #444; }
+        .icons {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0.5em;
+            margin: 1.6em 0;
+            text-align: center;
+            font-size: 0.85em;
+        }
+        .icons figure { margin: 0; }
+        .icons img {
+            width: 100%;
+            max-width: 110px;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background: #fff;
+        }
+        .icons figcaption { margin-top: 0.4em; color: #555; }
+        .note {
+            background: #f4f4f4;
+            padding: 1em;
+            border-radius: 6px;
+            margin-top: 2em;
+        }
+        a { color: #1976D2; }
+    </style>
+</head>
+<body>
+
+<h1>¿Qué es Aquatopos y cómo funciona?</h1>
+
+<p class="lead">Aquatopos es una aplicación para celulares (por ahora Android). Tocando el ícono de la aplicación, muestra si una bomba que distribuye agua en una comunidad está o no encendida. El nombre viene de <em>aqua</em> (agua, en latín) y <em>topos</em> (lugar, en griego).</p>
+
+<h2>El sistema</h2>
+<p>El sistema está formado por tres elementos:</p>
+<ul>
+    <li>La <strong>aplicación Aquatopos</strong> que, por seguridad, se debe instalar desde Google Play.</li>
+    <li>Un dispositivo llamado <strong>Fabiola</strong>.</li>
+    <li>Un lugar que guarda el estado de la bomba (si está o no encendida).</li>
+</ul>
+
+<h2>Fabiola</h2>
+<p>Fabiola es una caja con un circuito electrónico. Se encarga de guardar el estado de la bomba (si está o no encendida). Para averiguar dicho estado, se conecta indirectamente a la bomba.</p>
+
+<h2>La aplicación Aquatopos</h2>
+<p>Cuando se abre la aplicación en un celular, esta consulta el estado de la bomba:</p>
+<ul>
+    <li>Si no encuentra el estado, muestra la figura <em>"desconocido"</em> y se cierra.</li>
+    <li>Si el estado tiene más de tres minutos de antigüedad, la aplicación entiende que el dato ya no es confiable. En ese caso muestra la figura <em>"incomunicado"</em> y se cierra.</li>
+    <li>Si el dato es reciente, la app muestra un grifo:
+        <ul>
+            <li>con agua saliendo, si la bomba está encendida.</li>
+            <li>sin agua, si la bomba no está encendida.</li>
+        </ul>
+    </li>
+</ul>
+
+<div class="icons">
+    <figure><img src="img/f_appname.png" alt="Ícono de Aquatopos"><figcaption>Inicio</figcaption></figure>
+    <figure><img src="img/f_waterok1.png" alt="Agua disponible"><figcaption>SI entra agua</figcaption></figure>
+    <figure><img src="img/f_nowater1.png" alt="Sin agua"><figcaption>NO entra agua</figcaption></figure>
+    <figure><img src="img/f_disconnected.png" alt="Incomunicado"><figcaption>Incomunicado</figcaption></figure>
+    <figure><img src="img/f_baddata.png" alt="Desconocido"><figcaption>Desconocido</figcaption></figure>
+</div>
+
+<p>Planeamos hacer una versión de Aquatopos para iPhone.</p>
+
+<p>Para preguntas o comentarios favor usar el correo <a href="mailto:aquatopos@gmail.com">aquatopos@gmail.com</a>.</p>
+
+<div class="note">
+    <p style="margin:0;">Aquatopos fue hecha con un único fin: brindar a la comunidad un servicio gratuito y anónimo. Bajo la supervisión de Google Play: no recopila información de los usuarios; no promociona ni personas ni grupos ni productos ni servicios; no posee mecanismos para generar ingresos.</p>
+</div>
+
+<p style="margin-top:2em;"><a href="privacy_policy.html">Política de privacidad</a></p>
+
+</body>
+</html>
